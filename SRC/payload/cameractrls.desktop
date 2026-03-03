@@ -1,0 +1,20 @@
+[Desktop Entry]
+Categories=GNOME;GTK;Utility;X-GNOME-Utilities;Settings;HardwareSettings;
+Comment[en_US]=Edit Camera setting
+Comment=Edit Camera setting
+Exec=/bin/cameractrls/cameractrlsgtk.py
+GenericName[en_US]=Control Camera Settings
+GenericName=Control Camera Settings
+Icon=/usr/share/icons/cameractrls.png
+MimeType=
+Name[en_US]=Camera Ctrls
+Name=Camera Ctrls
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-DBUS-ServiceName=
+X-DBUS-StartupType=
+X-KDE-SubstituteUID=false
+X-KDE-Username=
